@@ -47,3 +47,37 @@
 1. **注册账号**：访问 [烤肉云专属注册链接](https://neipai.kaorouyun.com/#/register?code=p1Ds0yfx)，使用邮箱完成注册（系统自动发放 **1GB 试用流量**）。
 2. **导入订阅**：进入用户后台面板，点击「一键订阅」，将节点配置导入 **Clash Verge Rev** 或 **Shadowrocket**。
 3. **规则分流与测试**：开启客户端的**规则模式（Rule）**，选择延迟较低的地区节点（如日本、新加坡、美国等，使用 Claude/Gemini 建议优先测试美/日/新节点），确认连通后即可正常使用。
+
+## 2026 Clash Verge Rev 排查笔记：ChatGPT 能打开，但发送消息超时怎么办？
+
+**简短结论：** 网页能打开但发送消息超时时，先复现失败请求，核对命中规则和实际出口，再固定节点比较响应时间与失败次数。
+
+### 1. 找到发送消息时的失败请求
+
+我会先把 Clash Verge Rev 切到「规则」模式，再在浏览器开发者工具里打开「网络」面板，重新发送一条测试消息。找到报错或长时间等待的请求，记录它的域名和状态。
+
+接着在 Clash Verge Rev 的「连接」面板查找同一时间发起的连接，核对目标域名、命中规则和实际出口。若浏览器发出了请求，但连接面板里找不到对应记录，先检查这个浏览器是否通过系统代理或 TUN 接入客户端。
+
+### 2. 核对规则顺序和策略组
+
+如果失败请求命中了 `MATCH` 等通用规则，我会在当前订阅的「编辑规则」里，给确认过的目标域名加一条前置 `DOMAIN` 规则，策略选择配置中已有的代理组。保存后重新发起请求，查看新连接是否命中这条规则。
+
+如果规则已经命中，就打开该策略组核对实际节点。对照测试时手动固定节点，每次只切换一个节点。订阅更新后也可以按同样的方法复测一次。 [Clash Verge Rev 自定义规则文档](https://www.clashverge.dev/guide/rules.html)
+
+### 3. 用 curl 比较同一入口的响应
+
+把 `7897` 改成客户端实际的 HTTP 或混合代理端口，在每个候选节点下各跑几次，记录 HTTP 状态、首字节时间和超时次数。时间单位是秒。 [curl 命令手册](https://curl.se/docs/manpage.html)
+
+```bash
+curl --silent --show-error --output /dev/null \
+  --proxy http://127.0.0.1:7897 --noproxy "" \
+  --connect-timeout 5 --max-time 15 \
+  --write-out 'HTTP=%{http_code} TTFB=%{time_starttransfer}s TOTAL=%{time_total}s\n' \
+  https://chatgpt.com/
+```
+
+这条命令测的是网页入口的 HTTP 响应。即使收到响应，也要回到浏览器验证登录、发送消息和流式回复。若收到 `403` 或 `429`，记录状态和测试条件，再结合浏览器里的失败请求判断。
+
+### 线路参考
+
+[查看烤肉云注册页](https://neipai.kaorouyun.com/#/register?code=p1Ds0yfx)
