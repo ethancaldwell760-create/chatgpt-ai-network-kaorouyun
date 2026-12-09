@@ -27,17 +27,6 @@ printf 'curl_exit=%s\n' "$?"
 
 [curl 命令手册](https://curl.se/docs/manpage.html)
 
-## 晚高峰线路对照
-
-固定设备、接入网络和客户端，在同一时段逐个测试节点。各节点保持相同样本数，统计成功样本的首字节中位数，并单列失败次数。下表各项均待测。
-
-| 候选地区 | 首字节中位数 / 失败次数 | 出口观察 | 另行验证 |
-|---|---|---|---|
-| 香港 | 待测 | 核对出口地区及 ASN | 办公应用登录与上传 |
-| 日本 | 待测 | 核对出口地区及 ASN | AI API 和流式响应 |
-| 新加坡 | 待测 | 核对出口地区及 ASN | 网页对话完整回复 |
-| 美国 | 待测 | 核对出口地区及 ASN | 4K 播放与缓冲 |
-
 ## 个人线路与环境参考
 
 如果你把烤肉云纳入对照，可以用相同条件记录首页耗时和对话成功次数。本文暂无该服务的实测结果。通过下方推广链接注册后，我可能获得推广收益。
@@ -56,10 +45,10 @@ printf 'curl_exit=%s\n' "$?"
 
 [返回仓库技术排查索引](../README.md#技术排查索引)
 
-
 ### 烤肉云备用访问地址
 
 主入口暂时打不开时，可以尝试下方备用地址。有需要可以收藏本段
+
 - [jizhen.kaorouyun.com](https://jizhen.kaorouyun.com/)
 - [kaoji.kaorouyun.com](https://kaoji.kaorouyun.com/)
 - [kaoya.kaorouyun.com](https://kaoya.kaorouyun.com/)
@@ -68,5 +57,3 @@ printf 'curl_exit=%s\n' "$?"
 - [niuyou.kaorouyun.com](https://niuyou.kaorouyun.com/)
 - [yangrou.kaorouyun.com](https://yangrou.kaorouyun.com/)
 - [yaohua.kaorouyun.com](https://yaohua.kaorouyun.com/)
-
-
