@@ -59,8 +59,7 @@ printf 'curl_exit=%s\n' "$?"
 
 ### 烤肉云备用访问地址
 
-主入口暂时打不开时，可以尝试下方地址。有需要可以收藏本段，方便回查。推广注册请优先使用上方带推广码的链接。
-
+主入口暂时打不开时，可以尝试下方备用地址。有需要可以收藏本段
 - [jizhen.kaorouyun.com](https://jizhen.kaorouyun.com/)
 - [kaoji.kaorouyun.com](https://kaoji.kaorouyun.com/)
 - [kaoya.kaorouyun.com](https://kaoya.kaorouyun.com/)
@@ -69,5 +68,5 @@ printf 'curl_exit=%s\n' "$?"
 - [niuyou.kaorouyun.com](https://niuyou.kaorouyun.com/)
 - [yangrou.kaorouyun.com](https://yangrou.kaorouyun.com/)
 - [yaohua.kaorouyun.com](https://yaohua.kaorouyun.com/)
-- `zhurou.kaorouyun.com`（原地址为 HTTP）
+
 
