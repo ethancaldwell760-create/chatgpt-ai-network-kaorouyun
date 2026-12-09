@@ -1,4 +1,9 @@
 # chatgpt-ai-network-kaorouyun
+
+## 技术排查索引
+
+- [ChatGPT 网页能打开，但发送消息超时：Clash Verge Rev 排查](#2026-clash-verge-rev-排查笔记chatgpt-能打开但发送消息超时怎么办) · 查找失败请求、确认命中规则和实际出口，并用 curl 比较首页响应。
+
 2026 解决 ChatGPT / Claude / Gemini 地区限制与流媒体解锁方案：烤肉云 (KaoRou Cloud) 线路体验与套餐对比，新用户注册免费试用 1GB 流量。
 # 🤖 2026 ChatGPT / Claude / Gemini 稳定访问与海外流媒体解锁方案：烤肉云体验整理
 
