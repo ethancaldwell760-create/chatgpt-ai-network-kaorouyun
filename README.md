@@ -2,6 +2,7 @@
 
 ## 技术排查索引
 
+- [Clash Verge Rev 订阅导入失败怎么办？](docs/clash-verge-rev-subscription-import-failed.md) · 排查 client error(Connect)、订阅更新失败及格式兼容问题。
 - [Clash Verge Rev 订阅推荐：购买前检查与烤肉云测试步骤](docs/clash-verge-rev-subscription-buying-guide.md) · 核对订阅格式、套餐条款和导入后的实际表现。
 - [浏览器能访问，curl 却返回 HTTP 000？Clash Verge Rev 终端排查](docs/clash-verge-rev-curl-http-000.md) · 用 CONNECT 状态和退出码定位故障。
 - [ChatGPT 发送消息报 403 或 429：Clash Verge Rev 排查指南](docs/chatgpt-403-429-clash-verge-rev.md) · 按状态码排查，并核对规则和实际出口。
