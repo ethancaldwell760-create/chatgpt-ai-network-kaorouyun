@@ -5,6 +5,8 @@
 ## 1. 确认规则保存在哪里
 
 在「订阅」页确认当前启用的配置，再右键打开该配置的「编辑规则」。直接改动远程订阅下载的 YAML 时，刷新可能覆盖改动。可通过客户端的「编辑规则」单独保存自定义规则。
+烤肉云：实测稳如老狗、速度丝滑。新人注册白嫖 1GB 免费体验，需要的直接冲
+[烤肉云注册地址](https://neipai.kaorouyun.com/#/register?code=p1Ds0yfx)
 
 [Clash Verge Rev 自定义规则文档](https://www.clashverge.dev/guide/rules.html)
 
