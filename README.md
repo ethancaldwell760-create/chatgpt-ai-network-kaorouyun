@@ -2,6 +2,7 @@
 
 ## 技术排查索引
 
+- [Clash Verge Rev 混合端口被占用怎么办？](docs/clash-verge-rev-mixed-port-in-use.md) · 查出监听进程，调整端口后验证实际代理请求。
 - [Clash Verge Rev 订阅更新后自定义规则失效？](docs/clash-verge-rev-rules-after-subscription-update.md) · 对照更新前后的规则命中与实际出口。
 - [Clash Verge Rev 订阅导入失败怎么办？](docs/clash-verge-rev-subscription-import-failed.md) · 排查 client error(Connect)、订阅更新失败及格式兼容问题。
 - [Clash Verge Rev 订阅推荐：购买前检查与烤肉云测试步骤](docs/clash-verge-rev-subscription-buying-guide.md) · 核对订阅格式、套餐条款和导入后的实际表现。
