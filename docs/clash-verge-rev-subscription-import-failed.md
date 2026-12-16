@@ -112,3 +112,39 @@ printf 'EXIT=%s\n' "$?"
 通过上方带推广码的链接注册或购买，我可能获得推广收益。
 
 [返回技术教程首页](../README.md)
+
+
+## Clash Verge Rev 订阅更新报 403，浏览器却能下载怎么办？
+
+订阅更新报 403 时，先找出失败的是哪次请求，再对照浏览器和客户端的网络路径。域名根路径的响应可以作为连通性参考。
+
+### 1. 核对手动更新的最终结果
+
+记下时间，手动更新一次订阅，再看同一时间段的日志。若出现多次尝试，分别记录请求走直连还是代理、HTTP 状态和最终更新结果。分享日志时只保留必要的主机名和错误提示，隐藏完整链接、查询参数、Cookie 和订阅凭据。
+
+有用户报告 Clash Verge Rev v2.5.2 更新部分订阅时收到 403，而浏览器和 curl 可以获取同一订阅。对照时记录自己的客户端版本和实际请求结果。 [GitHub Issue #7752](https://github.com/clash-verge-rev/clash-verge-rev/issues/7752)
+
+### 2. 确认浏览器返回的内容
+
+查看浏览器得到的是配置文件、登录页还是访问验证页。浏览器可能沿用已登录的会话，也可能走不同的代理。记录内容类型和浏览器当前代理设置，再对照客户端失败的那次请求。
+
+### 3. 只用主机名检查连通性
+
+在 macOS 或 Linux 上，把 example.com 换成订阅服务器的主机名，保留 HTTPS。此命令只请求根路径，可避免把订阅凭据写进终端历史。
+
+~~~bash
+curl -q --silent --show-error --output /dev/null --connect-timeout 5 --max-time 12 --write-out 'http=%{http_code} connect=%{http_connect}\n' 'https://example.com/'
+printf 'curl_exit=%s\n' "$?"
+~~~
+
+| 观察结果 | 下一步 |
+|---|---|
+| 根路径返回 200、302 或 404 | 已收到根路径的 HTTP 响应。继续核对实际订阅地址与账户状态。 |
+| 根路径返回 403 | 根路径请求被拒绝。查看客户端日志，确认订阅请求是否也收到 403。 |
+| http=000 且 curl 报错 | 结合退出码和错误提示检查 DNS、连接或 TLS。 |
+| 客户端先报 403，随后更新成功 | 记录成功的那次尝试和最终结果。 |
+| 客户端持续 403，浏览器确实能获取配置 | 对照登录状态、网络路径和客户端版本，必要时向服务提供方反馈脱敏日志。 |
+
+curl 可能使用终端已有的代理环境变量。connect 是 HTTP 代理对 CONNECT 请求的响应码。值为 000 表示没有可报告的 CONNECT 响应。403 表示服务器拒绝了这次请求，订阅是否有效需要在服务后台确认。 [curl 命令手册](https://curl.se/docs/manpage.html) · [HTTP 403 规范](https://www.rfc-editor.org/rfc/rfc9110.html#name-403-forbidden)
+
+[终端 curl 返回 HTTP 000 的排查指南](clash-verge-rev-curl-http-000.md)
