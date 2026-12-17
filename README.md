@@ -2,6 +2,7 @@
 
 ## 技术排查索引
 
+- [Awesome AI 代理排障资源索引](https://github.com/ethancaldwell760-create/awesome-ai-proxy-troubleshooting) · 按故障查找客户端文档、案例和排查教程。
 - [Clash Verge Rev 退出后无法上网？检查系统代理残留](docs/clash-verge-rev-no-internet-after-exit.md) · 核对系统代理和本地端口。
 - [Clash Verge Rev 混合端口被占用怎么办？](docs/clash-verge-rev-mixed-port-in-use.md) · 查出监听进程，调整端口后验证实际代理请求。
 - [Clash Verge Rev 订阅更新后自定义规则失效？](docs/clash-verge-rev-rules-after-subscription-update.md) · 对照更新前后的规则命中与实际出口。
