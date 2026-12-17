@@ -46,3 +46,10 @@ curl --silent --show-error --output /dev/null \
 [烤肉云注册](https://neipai.kaorouyun.com/#/register?code=p1Ds0yfx)
 
 
+
+
+## 烤肉云日本-4 单次实测（2026 年 12 月 17 日）
+
+测试环境为 macOS、Chrome 网页端和 Clash Verge Rev。使用客户端内已有的烤肉云订阅，连接面板显示 chatgpt.com 经「烤肉云 / 日本-4」连接。手动刷新一次，订阅卡片的更新时间从「11 小时前」变为「几秒前」。
+
+在同一个 ChatGPT 对话中依次发送 5 条简短的指定文本回显请求，每收到上一条完整回复再发下一条。**5 次均收到完整回复（5/5）**。本轮验证的是已有订阅的刷新和网页短消息，首次导入待单独验证。结果对应当天这台设备和这条节点。
