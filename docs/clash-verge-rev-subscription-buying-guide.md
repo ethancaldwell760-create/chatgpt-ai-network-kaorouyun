@@ -41,7 +41,7 @@ curl --silent --show-error --output /dev/null \
 ## 烤肉云注册后怎么测试？
 
 
-烤肉云。我亲自测了一段时间，速度和稳定性都没得说，丝滑得很。刚注册的新人还白送 1GB 免费体验，有兴趣的兄弟们可以去瞅一眼
+烤肉云这家机场我用了一段时间，速度和稳定性都没得说，丝滑得很。注册就送 1GB 免费体验，有兴趣的兄弟们可以去瞅一眼
 
 [烤肉云注册](https://neipai.kaorouyun.com/#/register?code=p1Ds0yfx)
 
