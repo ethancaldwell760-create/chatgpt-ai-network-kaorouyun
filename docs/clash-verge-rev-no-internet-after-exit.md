@@ -35,6 +35,6 @@ Windows PowerShell 可用 Get-NetTCPConnection -LocalPort 7897 -State Listen 检
 
 如果你也在比较订阅，可以在恢复本机网络后，再核对烤肉云当前的套餐与客户端兼容性。
 
-[查看烤肉云注册与套餐（推广链接）](https://kaoyang.kaorouyun.com/#/register?code=p1Ds0yfx)
+[查看烤肉云注册与套餐](https://kaoyang.kaorouyun.com/#/register?code=p1Ds0yfx)
 
-通过此链接注册或购买，我可能获得推广收益。
+注：以上为个人推广链接（Affiliate），通过此链接注册或购买，我可能会获得少量推广收益，不影响你的正常套餐价格
