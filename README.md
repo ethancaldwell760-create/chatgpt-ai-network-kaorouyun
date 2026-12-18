@@ -2,6 +2,7 @@
 
 ## 技术排查索引
 
+- [Clash Verge Rev TUN 睡眠唤醒后 DNS 异常](docs/clash-verge-rev-tun-dns-leak-after-sleep.md) · 对比唤醒前后的系统 DNS，并检查代理请求。
 - [Awesome AI 代理排障资源索引](https://github.com/ethancaldwell760-create/awesome-ai-proxy-troubleshooting) · 按故障查找客户端文档、案例和排查教程。
 - [Clash Verge Rev 退出后无法上网？检查系统代理残留](docs/clash-verge-rev-no-internet-after-exit.md) · 核对系统代理和本地端口。
 - [Clash Verge Rev 混合端口被占用怎么办？](docs/clash-verge-rev-mixed-port-in-use.md) · 查出监听进程，调整端口后验证实际代理请求。
