@@ -95,3 +95,4 @@ curl --silent --show-error --output /dev/null \
 ### 线路参考
 
 [查看烤肉云注册页](https://neipai.kaorouyun.com/#/register?code=p1Ds0yfx)
+- [Clash Verge Rev Windows TUN 启动失败](docs/clash-verge-rev-tun-start-error.md) · 对照显式代理、虚拟网卡和服务模式。
