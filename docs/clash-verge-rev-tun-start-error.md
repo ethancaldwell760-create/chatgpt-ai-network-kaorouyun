@@ -22,4 +22,4 @@ curl.exe -I --proxy http://127.0.0.1:7897 --connect-timeout 5 --max-time 15 http
 
 **节点全红就是线路失效吗？** 先关闭 TUN，以同一节点测试显式代理并查看日志。
 
-[烤肉云注册入口（推广链接）](https://kaoyang.kaorouyun.com/#/register?code=p1Ds0yfx)。通过此链接注册或购买时，我可能获得推广收益。
+[烤肉云注册入口](https://kaoyang.kaorouyun.com/#/register?code=p1Ds0yfx)。
