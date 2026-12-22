@@ -96,3 +96,8 @@ curl --silent --show-error --output /dev/null \
 
 [查看烤肉云注册页](https://neipai.kaorouyun.com/#/register?code=p1Ds0yfx)
 - [Clash Verge Rev Windows TUN 启动失败](docs/clash-verge-rev-tun-start-error.md) · 对照显式代理、虚拟网卡和服务模式。
+
+
+## 技术排查索引补充
+
+- [Clash Verge Rev 换端口后 curl 仍连旧端口？用 -q 排查默认配置](docs/clash-curlrc.md) · 对比默认配置与显式代理请求。
