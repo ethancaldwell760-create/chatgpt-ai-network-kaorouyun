@@ -103,3 +103,5 @@ curl --silent --show-error --output /dev/null \
 - [Clash Verge Rev 换端口后 curl 仍连旧端口？用 -q 排查默认配置](docs/clash-curlrc.md) · 对比默认配置与显式代理请求。
 
 - [Clash Verge Rev 下 curl -I 访问 ChatGPT 返回 405](docs/clash-head-405.md) · 区分 CONNECT 与 HEAD，使用 GET 复核。
+
+- [指定了 --proxy，curl 为什么还会跳过 Clash Verge Rev？](docs/clash-curl-no-proxy.md) · 用 proxy_used 对照 NO_PROXY 是否生效。
