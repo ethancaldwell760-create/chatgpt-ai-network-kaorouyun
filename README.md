@@ -105,3 +105,5 @@ curl --silent --show-error --output /dev/null \
 - [Clash Verge Rev 下 curl -I 访问 ChatGPT 返回 405](docs/clash-head-405.md) · 区分 CONNECT 与 HEAD，使用 GET 复核。
 
 - [指定了 --proxy，curl 为什么还会跳过 Clash Verge Rev？](docs/clash-curl-no-proxy.md) · 用 proxy_used 对照 NO_PROXY 是否生效。
+
+- [AI 回复总在最后一次性显示？用 curl -N 排查流式输出缓冲](docs/ai-sse-curl-buffering.md) · 对比管道读到第一条和最后一条 SSE 事件的时间。
