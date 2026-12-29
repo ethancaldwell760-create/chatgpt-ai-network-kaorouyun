@@ -58,4 +58,10 @@ exit=0
 
 验证范围：本地模拟检查了代理选择，实际 Clash Verge Rev、TUN 和目标网络待测。
 
+## 比较线路前，先确认请求经过了代理
+
+如果清空排除项后 `proxy` 才从 0 变成 1，先修正原脚本的配置。等两次请求都能在客户端日志中找到，再固定目标地址，只切换出口，比较连接结果。
+
+[烤肉云注册入口（可选线路参考）](https://neipai.kaorouyun.com/#/register?code=p1Ds0yfx)。通过此链接注册或购买，我可能获得推广收益。
+
 参考：[curl 命令手册](https://curl.se/docs/manpage.html#--noproxy) · [write-out 字段](https://curl.se/docs/manpage.html#-w) · [默认配置文件排查](clash-curlrc.md)

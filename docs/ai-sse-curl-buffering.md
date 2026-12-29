@@ -87,4 +87,10 @@ default exit 0 events(s) [2.01, 2.01, 2.01]
 
 本地验证只覆盖模拟 SSE 流与 curl 管道。真实 AI 服务、代理网关和客户端界面待测。
 
+## 什么时候值得换线路做对照？
+
+如果加上 `-N` 后事件已经逐条出现，先保留这项修改，无需更换线路。若排除了输出缓冲，仍想比较不同出口，请固定设备、测试流和客户端版本，分别记录首条事件的等待时间和后续事件间隔。
+
+[查看烤肉云注册入口，了解线路方案](https://neipai.kaorouyun.com/#/register?code=p1Ds0yfx)。通过此链接注册或购买，我可能获得推广收益。
+
 参考：[curl 的 --no-buffer 选项](https://curl.se/docs/manpage.html#--no-buffer) · [HTML 标准中的 SSE 事件流解析](https://html.spec.whatwg.org/multipage/server-sent-events.html#event-stream-interpretation)
