@@ -108,3 +108,10 @@ curl --silent --show-error --output /dev/null \
 
 - [AI 回复总在最后一次性显示？用 curl -N 排查流式输出缓冲](docs/ai-sse-curl-buffering.md) · 对比管道读到第一条和最后一条 SSE 事件的时间。
 - [AI 接口返回 200，POST 正文却没了？用 curl 对照 302 和 307](docs/curl-post-redirect-302-307.md) · 同时核对重定向后的方法、正文长度和最终状态码。
+
+
+## 电脑与手机订阅图解
+
+- 第一次配置可先在[烤肉云使用指南](https://ethancaldwell760-create.github.io/chatgpt-ai-network-kaorouyun/)中选择设备，或直接查看[订阅地址在哪里复制](https://ethancaldwell760-create.github.io/chatgpt-ai-network-kaorouyun/subscribe.html)。
+- 已有订阅可按设备查看 [Clash Verge Rev 电脑端图解](https://ethancaldwell760-create.github.io/chatgpt-ai-network-kaorouyun/clash.html#import) 或 [iPhone 与 iPad 小火箭图解](https://ethancaldwell760-create.github.io/chatgpt-ai-network-kaorouyun/shadowrocket.html#import)。
+- 遇到报错时，按提示查看 [7897 端口占用](https://ethancaldwell760-create.github.io/chatgpt-ai-network-kaorouyun/clash-verge-rev-mixed-port-in-use.html) 或 [client error(Connect) 导入失败](https://ethancaldwell760-create.github.io/chatgpt-ai-network-kaorouyun/clash-verge-rev-subscription-import-failed.html)。
