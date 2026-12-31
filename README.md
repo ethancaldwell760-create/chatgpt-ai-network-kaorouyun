@@ -107,3 +107,4 @@ curl --silent --show-error --output /dev/null \
 - [指定了 --proxy，curl 为什么还会跳过 Clash Verge Rev？](docs/clash-curl-no-proxy.md) · 用 proxy_used 对照 NO_PROXY 是否生效。
 
 - [AI 回复总在最后一次性显示？用 curl -N 排查流式输出缓冲](docs/ai-sse-curl-buffering.md) · 对比管道读到第一条和最后一条 SSE 事件的时间。
+- [AI 接口返回 200，POST 正文却没了？用 curl 对照 302 和 307](docs/curl-post-redirect-302-307.md) · 同时核对重定向后的方法、正文长度和最终状态码。
