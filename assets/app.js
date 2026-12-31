@@ -1,3 +1,4 @@
+catalog.unshift(["Clash 混合端口诊断", "port-check.html", "7897 address already in use 混合端口 Clash Verge Rev 端口占用"])
 const $=sel=>document.querySelector(sel), all=sel=>Array.from(document.querySelectorAll(sel))
 const toggleMenu=enabled=>{
  $('#side').classList.toggle('open',enabled)
